@@ -1,4 +1,5 @@
-# Grinder (Block)
+# Machines
+## Grinder
 A block for grinding stuff :)
 
 Recipe:
@@ -33,3 +34,21 @@ At this time, the grinder does support ore-dictionary which means that any mods 
 * Tall grass &nbsp;&nbsp; -> &nbsp;&nbsp; 1 Lime dye
 * Any colour of wool &nbsp;&nbsp; -> &nbsp;&nbsp; 3 String
 * Any colour of carpet &nbsp;&nbsp; -> &nbsp;&nbsp; 2 String
+
+## Electric Furnace
+
+
+## Furnace Generator
+
+
+## Charger
+
+
+## Solar Panel
+
+
+## Capacitor
+
+
+## Cables
+### Lead Cable
