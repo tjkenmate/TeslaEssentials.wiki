@@ -36,7 +36,17 @@ At this time, the grinder does support ore-dictionary which means that any mods 
 * Any colour of carpet &nbsp;&nbsp; -> &nbsp;&nbsp; 2 String
 
 ## Electric Furnace
+A block for generating power :D
 
+Recipe:
+
+|               |               |       |
+| ------------- |:-------------:| -----:|
+| Tin ingot | Tin ingot | Tin ingot |
+| Furnace | Coal Block | Furnace |
+| Tin ingot | Tin ingot | Tin ingot |
+
+WIP
 
 ## Furnace Generator
 
